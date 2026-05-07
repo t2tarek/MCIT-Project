@@ -1,0 +1,86 @@
+# Ignore node_modules (Node.js dependencies)
+node_modules/
+
+# ASP.NET Core build output
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Resharper
+_ReSharper*/
+*Resharper*
+
+# Rider
+.idea/
+
+# Build results (for both .NET and MSBuild)
+[Bb]in/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+artifacts/
+
+# NuGet packages
+*.nuget.props
+*.nuget.targets
+packages/
+NuGetPackages/
+
+# Logs
+*.log
+logs*/
+*.vscode/
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+
+# Test results
+TestResults/
+testresults/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+coveragereport/
+
+# Docker
+.dockerignore
+Dockerfile*
+
+# Local configuration files
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# Optional: If you're using webpack, vite, or other frontend tools
+
+build/
+out/
+.next/
+.nuxt/
+
+
+# Optional: Ignore IDE-specific files (beyond VS)
+*.swp
+*.swo
+*~
+
+
+bin/
+obj/
